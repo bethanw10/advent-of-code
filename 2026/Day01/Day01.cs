@@ -28,6 +28,7 @@
                 .Select(n => int.Parse(n.Key))
                 .Aggregate((i, acc) => i * acc);
         }
+
         private static int Part2(string[] lines)
         {
             var counts = new Dictionary<string, int>();
