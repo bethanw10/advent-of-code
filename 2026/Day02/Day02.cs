@@ -1,6 +1,4 @@
-﻿using static System.Net.Mime.MediaTypeNames;
-
-namespace Day02
+﻿namespace Day02
 {
     internal static class Day02
     {
@@ -31,18 +29,6 @@ namespace Day02
             return totalDistance;
         }
 
-        private static int Distance(int next, int prev)
-        {
-            var diff = next - prev;
-
-            return diff switch
-            {
-                0 => COLOURS.Length,
-                > 0 => diff,
-                < 0 => COLOURS.Length + diff
-            };
-        }
-
         private static int Part2(string input)
         {
             var chars = input.ToCharArray();
@@ -69,27 +55,16 @@ namespace Day02
             return totalDistance;
         }
 
-        private static int Part2a(string input)
+        private static int Distance(int next, int prev)
         {
-            var chars = input.ToCharArray();
+            var diff = next - prev;
 
-            var prev = 0;
-            var totalDistance = 0;
-
-            var order = "rvbgyo";
-
-            foreach (var c in order)
+            return diff switch
             {
-                
-            }
-
-            var num = chars.Count(i => i == COLOURS[prev]);
-
-            totalDistance += (num - 1) * COLOURS.Length;
-
-            chars = chars.Where(i => i != COLOURS[prev]).ToArray();
-
-            return totalDistance;
+                0 => COLOURS.Length,
+                > 0 => diff,
+                < 0 => COLOURS.Length + diff
+            };
         }
     }
 }
