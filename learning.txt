@@ -1,0 +1,4 @@
+﻿﻿Day 3
+Alternatively:
+- Could have made the grid only contain #, the dots are irrelevant
+- Cheack each pair of points, and see if the other corners exist

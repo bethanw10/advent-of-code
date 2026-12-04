@@ -1,4 +1,36 @@
-﻿3
-Alternatively:
-- Could have made the grid only contain #, the dots are irrelevant
-- Cheack each pair of points, and see if the other corners exist
+﻿﻿1
+
+2
+Regex - reference first capturing group using \1
+e.g. (\d+)\1 matches a repeated set of digits
+
+3
+arr[..^1] to get slice of all but last element
+char array to string -> new string(chars)
+
+4
+convolution " convolution is a mathematical operation on two functions 
+f and g that produces a third function f∗g as the integral of the product of the two functions after one is reflected about the y-axis and shifted"
+
+
+6
+Alternatively could have Transposed the array?
+
+8
+Disjoint Union + Union FindPriorityQueue
+
+9
+Use ulong for large calculations
+GeneratedREgex
+"Even–odd rule"
+
+10
+BFS + DFS - BFS was better here
+
+11
+DFS with memoization 
+
+2024
+
+Day 5 
+Kahn's algorithm
