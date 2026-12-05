@@ -22,7 +22,7 @@
 
                 while (n < line.Length)
                 {
-                    if (SequenceIsLength(line, n))
+                    if (IsMinimumInstructionLength(line, n))
                     {
                         break;
                     } 
@@ -37,7 +37,7 @@
         }
 
 
-        private static bool SequenceIsLength(string line, int n)
+        private static bool IsMinimumInstructionLength(string line, int n)
         {
             for (var i = 0; i < n; i++)
             {
